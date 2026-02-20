@@ -1,0 +1,23 @@
+body{
+    background-color: gainsboro;
+
+}
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color:olivedrab;
+}
+li{
+    float: left;
+}
+li a{
+    padding: 20px;
+    display: block;
+    text-decoration: none;
+    text-align: center;
+}
+li a:hover{
+    background-color: bisque;
+}

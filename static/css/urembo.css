@@ -1,0 +1,17 @@
+ol{
+    color: green;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: medium;
+}
+table{
+    width: 85%;
+    border-collapse: collapse;
+}
+th ,td{
+    border: 2px solid maroon;
+    padding: 15px;
+    font-variant: small-caps;
+    font-size: medium;
+    background-color: brown;
+    margin-top: 3%;
+}
